@@ -1,4 +1,21 @@
-﻿# ZMAX Terminal
+﻿[README.md](https://github.com/user-attachments/files/36619500/README.md)
+# ZMAX Terminal
+
+<div align="center">
+  <img src="character.jpeg" alt="ZMAX Terminal artwork — a monochrome anime character" width="200">
+
+  **A bilingual terminal with a dark aesthetic and a real Windows console.**
+
+  Developed by **Eyad Alaa**
+
+  ![Version](https://img.shields.io/badge/version-2.0.0-242424?style=for-the-badge)
+  ![Windows](https://img.shields.io/badge/platform-Windows-333333?style=for-the-badge&logo=windows&logoColor=white)
+  ![Python](https://img.shields.io/badge/built%20with-Python-444444?style=for-the-badge&logo=python&logoColor=white)
+  ![PySide6](https://img.shields.io/badge/UI-PySide6-555555?style=for-the-badge&logo=qt&logoColor=white)
+  ![ConPTY](https://img.shields.io/badge/terminal-Windows%20ConPTY-333333?style=for-the-badge)
+  ![Languages](https://img.shields.io/badge/languages-Arabic%20%7C%20English-444444?style=for-the-badge)
+  ![UTF-8](https://img.shields.io/badge/text-UTF--8%20%26%20RTL-555555?style=for-the-badge)
+</div>
 
 An interactive, bilingual (Arabic & English) Windows desktop terminal built with **PySide6** and native **Windows ConPTY** (`CreatePseudoConsole`), supporting **PowerShell**, **CMD**, and **Python** with live streaming I/O, UTF-8 Arabic rendering, and interactive CLI tools such as **OpenAI Codex**.
 
@@ -25,6 +42,12 @@ python zmax_terminal.py
 ```
 
 Or double-click `run_zmax.bat`.
+
+## Artwork
+
+<div align="center">
+  <img src="welcome.jpeg" alt="Monochrome welcome artwork of a character wearing headphones" width="200">
+</div>
 
 ## Usage
 
